@@ -1,1 +1,1 @@
-pappygrapher.github.io/hgg/
+pappygrapher.github.io
